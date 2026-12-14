@@ -1,0 +1,5 @@
+/connect4
+/connect4.exe
+/connect4.dat
+*.o
+*.obj
